@@ -5,12 +5,12 @@
 class Dagger < Formula
   desc "Dagger is an integrated platform to orchestrate the delivery of applications"
   homepage "https://dagger.io"
-  version "1.0.0-beta.31"
+  version "1.0.0-beta.32"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://dl.dagger.io/dagger/releases/1.0.0-beta.31/dagger_v1.0.0-beta.31_darwin_amd64.tar.gz"
-      sha256 "25e54053a909ca2d13756c34094bf7f9b9e8fd64d8fe8fbac7e14e46c7579a08"
+      url "https://dl.dagger.io/dagger/releases/1.0.0-beta.32/dagger_v1.0.0-beta.32_darwin_amd64.tar.gz"
+      sha256 "247ddcfab6039516e82842a9672c72d1c26d0aaddf9997ad5f6fa0323eeb1c2c"
 
       def install
         bin.install "dagger"
@@ -18,8 +18,8 @@ class Dagger < Formula
     end
 
     if Hardware::CPU.arm?
-      url "https://dl.dagger.io/dagger/releases/1.0.0-beta.31/dagger_v1.0.0-beta.31_darwin_arm64.tar.gz"
-      sha256 "36bca560333ba784964800556ed957b7b1027fd77460674d6f8528a4e682963b"
+      url "https://dl.dagger.io/dagger/releases/1.0.0-beta.32/dagger_v1.0.0-beta.32_darwin_arm64.tar.gz"
+      sha256 "64e8673bad6ae20eea413f1ad5a19f4c048c2e99942afbe87fa27591b227deb6"
 
       def install
         bin.install "dagger"
@@ -29,8 +29,8 @@ class Dagger < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://dl.dagger.io/dagger/releases/1.0.0-beta.31/dagger_v1.0.0-beta.31_linux_amd64.tar.gz"
-      sha256 "c5befd46d137224dead9419c346927026d5dceb7707e7a5f26d867432015d2d0"
+      url "https://dl.dagger.io/dagger/releases/1.0.0-beta.32/dagger_v1.0.0-beta.32_linux_amd64.tar.gz"
+      sha256 "ca856b5ef26d4c5e425c4cdc276d7112128022ca327d0442bd3743eec61da021"
 
       def install
         bin.install "dagger"
@@ -38,8 +38,8 @@ class Dagger < Formula
     end
 
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://dl.dagger.io/dagger/releases/1.0.0-beta.31/dagger_v1.0.0-beta.31_linux_arm64.tar.gz"
-      sha256 "f4ab111e9e0715068c64a8754fd83829d7d5c28d47c20a0e7e254608cb985ba8"
+      url "https://dl.dagger.io/dagger/releases/1.0.0-beta.32/dagger_v1.0.0-beta.32_linux_arm64.tar.gz"
+      sha256 "0df8f23f40218a8b3f475a7c439af0e40dfe6cddbbb129b02e0b97e71408513d"
 
       def install
         bin.install "dagger"
